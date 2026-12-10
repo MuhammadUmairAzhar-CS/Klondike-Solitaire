@@ -197,7 +197,3 @@ With only 52 cards these costs are negligible in practice. The project currently
 ## Author
 
 **Umair Azhar** — Computer Science, University of Engineering & Technology (UET), Lahore
-
-## License
-
-Released under the [MIT License](LICENSE).
