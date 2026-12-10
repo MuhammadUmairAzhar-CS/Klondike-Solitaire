@@ -61,7 +61,6 @@ solitaire-dsa/
 ├── card.py          # Card class, suit/rank constants, deck creation, Fisher–Yates shuffle
 ├── structures.py    # Hand-written Stack, Queue, Node and LinkedList
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
